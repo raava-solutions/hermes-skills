@@ -1,0 +1,40 @@
+# Hermes Skills Registry Manifest
+# This file is the source of truth for all available skills.
+# Hermes reads this to validate skill references and resolve paths.
+
+registry:
+  name: hermes-skills
+  version: "1.0.0"
+  maintainer: raava-solutions
+
+skills:
+  - name: raava-fleet-ops
+    category: common
+    path: common/raava-fleet-ops/SKILL.md
+    version: "1.0.0"
+    description: Core fleet agent operating instructions — status reporting, communication standards, SOUL.md compliance
+    required: true
+
+  - name: lead-qualification
+    category: sales
+    path: sales/lead-qualification/SKILL.md
+    version: "1.0.0"
+    description: Qualify inbound leads with discovery questions, fit scoring, and next-step recommendations
+
+  - name: ticket-triage
+    category: support
+    path: support/ticket-triage/SKILL.md
+    version: "1.0.0"
+    description: Categorize and prioritize support tickets, draft responses, escalate when needed
+
+  - name: market-analysis
+    category: research
+    path: research/market-analysis/SKILL.md
+    version: "1.0.0"
+    description: Research competitors, analyze market segments, produce structured intelligence reports
+
+  - name: system-monitoring
+    category: operations
+    path: operations/system-monitoring/SKILL.md
+    version: "1.0.0"
+    description: Monitor system health, interpret logs and metrics, recommend remediation actions
