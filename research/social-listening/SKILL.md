@@ -80,7 +80,7 @@ and reason.
 
 ## Output Format
 
-```
+```text
 Social Listening Brief - [topic] - [date]
 
 Executive summary:
