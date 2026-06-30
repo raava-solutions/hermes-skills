@@ -33,6 +33,12 @@ skills:
     version: "1.0.0"
     description: Research competitors, analyze market segments, produce structured intelligence reports
 
+  - name: social-listening
+    category: research
+    path: research/social-listening/SKILL.md
+    version: "1.0.0"
+    description: Track X/Twitter market signals with Hermes Tweet for competitor, customer, and trend intelligence
+
   - name: system-monitoring
     category: operations
     path: operations/system-monitoring/SKILL.md
